@@ -29,15 +29,9 @@ I build and ship production AI systems end to end: from data pipelines, fine-tun
 - **Retrieval & Evals:** Qdrant, FAISS, BM25 + RRF, Docling, OCR/VLM evaluation, citation validation, scenario & regression testing
 - **Backend & Serving:** FastAPI, NestJS, Next.js, PostgreSQL, MongoDB, Redis, DuckDB, vLLM, LiteLLM, LiveKit, Docker, Linux, Pytest, GitHub Actions
 
-### Open Source Proof of Work
-
-- **[ReActMCP](https://github.com/mshojaei77/ReActMCP)** (145★, 29 forks) — MCP web-search server and agent client; expanding into v2 with multi-provider routing and spend guardrails.
-- **[ParsiEval](https://github.com/mshojaei77)** (42★) — Persian LLM evaluation suite (knowledge, multimodal Konkur exams, fluency) with resumable runners and Gradio leaderboards.
-- **[Invoice-to-Pay Agent](https://github.com/mshojaei77)** — MIT-licensed enterprise automation reference (`FastAPI`, `LangGraph`, `Docling`) featuring document extraction, three-way matching, human approval, and audit logs.
-- **[Hugging Face](https://huggingface.co/mshojaei77)** — **15 open models and 28 datasets**, including Gemma 3 / 3n Persian fine-tunes, tokenizers, a 14.7M-row corpus, and a Persian OCR benchmark.
-
 > Evals over vibes. Evidence over confident output. Measure latency, cost, quality, and failure modes.
 
+---
 **Hiring for Applied AI, Forward-Deployed AI, or LLM Systems roles? Reach me at [shojaei.dev@gmail.com](mailto:shojaei.dev@gmail.com) or on [LinkedIn](https://www.linkedin.com/in/mshojaei77).**
 
 *read my technical notes at [mshojaei77.github.io](https://mshojaei77.github.io).*
