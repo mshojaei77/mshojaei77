@@ -38,6 +38,7 @@ I build and ship production AI systems end to end: from data pipelines, fine-tun
 
 > Evals over vibes. Evidence over confident output. Measure latency, cost, quality, and failure modes.
 
-*Hiring for Applied AI, Forward-Deployed AI, or LLM Systems roles? Reach me at [shojaei.dev@gmail.com](mailto:shojaei.dev@gmail.com) or on [LinkedIn](https://www.linkedin.com/in/mshojaei77).
+**Hiring for Applied AI, Forward-Deployed AI, or LLM Systems roles? Reach me at [shojaei.dev@gmail.com](mailto:shojaei.dev@gmail.com) or on [LinkedIn](https://www.linkedin.com/in/mshojaei77).**
 
-read my technical notes at [mshojaei77.github.io](https://mshojaei77.github.io).*
+*read my technical notes at [mshojaei77.github.io](https://mshojaei77.github.io).*
+---
